@@ -11,3 +11,9 @@
 I found this article interesting because it shows how artificial intelligence and deep learning are being applied to professional sports, specifically football refereeing. VAR has already changed how games are officiated, but this paper explores how automation could further reduce human bias and improve decision-making speed. Instead of relying entirely on referees to manually review footage, the system analyzes multiple camera angles and attempts to classify fouls and their severity automatically. What stood out to me was how complex this task is. Even with advanced deep learning models and thousands of video clips, the system still struggles to reach high accuracy.Lots of issues like limited data, unbalanced datasets, and video quality affect current performance. 
 
 One aspect I found especially interesting was how the system uses multi-view video analysis. By combining footage from different camera angles, the model can better understand player interactions and fouls. What stood out to me most was the gap between the system’s potential and its current performance. According to the poster, the model achieved around 53% testing accuracy, which shows that while the approach is promising, it is not yet reliable enough for real-world deployment. 
+
+
+
+## Comment by Nebiyu
+
+I like how this article is honest about the current limits of the model instead of pretending the system is ready for real matches. It makes the research feel real and shows that progress in AI often comes step by step, especially in complex settings like professional sports.
